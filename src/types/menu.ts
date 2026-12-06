@@ -39,10 +39,20 @@ export interface MenuItem {
   image: string;
   popular?: boolean;
   available: boolean;
+  isDailySpecial: boolean;
+  specialPrice?: number;
+  specialTagline?: string;
   sizeOptions?: SizeOption[];
   milkOptions?: MilkOption[];
   sugarOptions?: SugarOption[];
   extraOptions?: ExtraOption[];
   prepTimeMinutes?: number;
   calories?: number;
+}
+
+export interface CatalogStats {
+  total: number;
+  inStock: number;
+  soldOut: number;
+  activeSpecials: number;
 }

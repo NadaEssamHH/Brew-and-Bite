@@ -1,10 +1,25 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Coffee, ArrowRight, Sparkles, Clock, ShieldCheck } from 'lucide-react';
+import { Coffee, ArrowRight, Sparkles, Clock, ShieldCheck, Flame } from 'lucide-react';
 import { HERO_SLIDES } from '../../data/homeData';
+import { useCart } from '../../hooks/useCart';
+import { formatCurrency } from '../../lib/whatsapp';
 
 export const Hero: React.FC = () => {
   const slide = HERO_SLIDES[0];
+  const { menuItems } = useCart();
+
+  const featuredItem = useMemo(() => {
+    return (
+      menuItems.find((item) => item.isDailySpecial && item.available) ||
+      menuItems.find((item) => item.popular && item.available) ||
+      menuItems[0]
+    );
+  }, [menuItems]);
+
+  const hasSpecialPrice =
+    featuredItem?.isDailySpecial &&
+    typeof featuredItem.specialPrice === 'number';
 
   return (
     <section className="relative bg-stone-950 text-white overflow-hidden py-20 lg:py-32">
@@ -75,24 +90,60 @@ export const Hero: React.FC = () => {
           <div className="lg:col-span-5 relative hidden lg:block">
             <div className="relative mx-auto max-w-md rounded-3xl overflow-hidden border border-stone-800 shadow-2xl bg-stone-900/90 p-4">
               <img
-                src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80"
-                alt="Signature Latte"
+                src={
+                  featuredItem?.image ||
+                  'https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80'
+                }
+                alt={featuredItem?.name || 'Signature Latte'}
                 className="w-full h-72 object-cover rounded-2xl mb-4"
               />
               <div className="p-2 space-y-2">
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-bold text-amber-400 uppercase tracking-wider">Top Featured</span>
-                  <span className="text-amber-300 font-extrabold text-lg">$5.50</span>
+                <div className="flex justify-between items-center gap-2">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-amber-400 uppercase tracking-wider">
+                    {featuredItem?.isDailySpecial && <Flame className="w-3.5 h-3.5" />}
+                    <span>
+                      {featuredItem?.isDailySpecial
+                        ? "Today's Special"
+                        : 'Top Featured'}
+                    </span>
+                  </span>
+                  {featuredItem && (
+                    <div className="flex items-baseline gap-2">
+                      {hasSpecialPrice ? (
+                        <>
+                          <span className="text-amber-300 font-extrabold text-lg">
+                            {formatCurrency(featuredItem.specialPrice!)}
+                          </span>
+                          <span className="text-stone-400 text-xs line-through">
+                            {formatCurrency(featuredItem.price)}
+                          </span>
+                        </>
+                      ) : (
+                        <span className="text-amber-300 font-extrabold text-lg">
+                          {formatCurrency(featuredItem.price)}
+                        </span>
+                      )}
+                    </div>
+                  )}
                 </div>
-                <h3 className="text-xl font-bold text-white font-serif">Signature Spanish Latte</h3>
+                <h3 className="text-xl font-bold text-white font-serif">
+                  {featuredItem?.name || 'Signature Spanish Latte'}
+                </h3>
                 <p className="text-stone-400 text-xs line-clamp-2">
-                  Double espresso pulled from washed Sidama beans with textured condensed milk.
+                  {featuredItem?.description ||
+                    'Double espresso pulled from washed Sidama beans with textured condensed milk.'}
                 </p>
                 <Link
-                  to="/menu"
+                  to={
+                    featuredItem && featuredItem.available
+                      ? `/product/${featuredItem.id}`
+                      : '/menu'
+                  }
                   className="block text-center w-full py-2.5 mt-2 bg-amber-600/20 hover:bg-amber-600 text-amber-300 hover:text-white rounded-xl text-xs font-bold transition-all"
                 >
-                  Order Now on Menu
+                  {featuredItem?.available === false
+                    ? 'View Menu Availability'
+                    : 'Order Now on Menu'}
                 </Link>
               </div>
             </div>

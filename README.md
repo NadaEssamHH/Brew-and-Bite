@@ -34,5 +34,25 @@ Make sure you have Node.js installed on your machine.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/NadaEssamHH/Brew-and-Bite.git](https://github.com/NadaEssamHH/Brew-and-Bite.git)
-   cd brew-and-bite
+   git clone https://github.com/NadaEssamHH/Brew-and-Bite.git
+   cd Brew-and-Bite
+   ```
+
+2. **Install frontend & backend dependencies:**
+   ```bash
+   npm install
+   npm --prefix server install
+   ```
+
+3. **Run the Backend API server (port 3001):**
+   ```bash
+   npm run server
+   ```
+   On first run, `server/data/menu.json` is automatically seeded with the initial menu catalog.
+
+4. **Run the Frontend dev server (in a second terminal):**
+   ```bash
+   npm run dev
+   ```
+   Vite proxies `/api/*` requests directly to `http://localhost:3001`.
+
