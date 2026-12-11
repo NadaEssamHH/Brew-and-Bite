@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link, Navigate } from 'react-router-dom';
+import { ArrowLeft } from 'lucide-react';
 import { useCart } from '../hooks/useCart';
 import { CheckoutForm } from '../components/checkout/CheckoutForm';
-import { ArrowLeft, ShieldCheck } from 'lucide-react';
 
 export const Checkout: React.FC = () => {
   const { cartItems } = useCart();
@@ -13,28 +13,19 @@ export const Checkout: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
-      
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-stone-200 pb-6">
-        <div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold font-serif text-stone-900">
-            Pickup Checkout
-          </h1>
-          <p className="text-stone-500 text-sm mt-1">
-            Specify your contact information and choose Table or Takeaway Pickup.
-          </p>
-        </div>
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-oat pb-6">
+        <h1 className="font-display text-3xl sm:text-4xl text-primary">Checkout</h1>
 
         <Link
           to="/cart"
-          className="inline-flex items-center gap-2 text-stone-600 hover:text-amber-700 font-semibold text-sm"
+          className="inline-flex items-center gap-2 text-cocoa hover:text-secondary font-semibold text-sm"
         >
-          <ArrowLeft className="w-4 h-4" />
-          <span>Back to Cart</span>
+          <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+          <span>Back to cart</span>
         </Link>
       </div>
 
       <CheckoutForm />
-
     </div>
   );
 };
