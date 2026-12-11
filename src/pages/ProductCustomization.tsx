@@ -6,6 +6,7 @@ import { ProductCustomization as ProductCustomizationForm } from '../components/
 import { QuantitySelector } from '../components/product/QuantitySelector';
 import { AddToCartButton } from '../components/product/AddToCartButton';
 import { CartItemOptions } from '../types/cart';
+import { getEffectivePrice } from '../lib/menuApi';
 import { ArrowLeft, Ban } from 'lucide-react';
 
 export const ProductCustomization: React.FC = () => {
@@ -45,15 +46,15 @@ export const ProductCustomization: React.FC = () => {
     );
   }
 
-  // Calculate total unit price based on customization
+  // Calculate total unit price based on customization (uses specialPrice when Daily Special)
   const unitPrice = useMemo(() => {
-    let base = product.price;
+    let base = getEffectivePrice(product);
     if (selectedOptions.size) base += selectedOptions.size.priceModifier;
     if (selectedOptions.milk) base += selectedOptions.milk.priceModifier;
     if (selectedOptions.extras && selectedOptions.extras.length > 0) {
       base += selectedOptions.extras.reduce((sum, e) => sum + e.price, 0);
     }
-    return base;
+    return Math.round(base * 100) / 100;
   }, [product, selectedOptions]);
 
   const totalPrice = unitPrice * quantity;
