@@ -1,81 +1,82 @@
 import React from 'react';
-import { CustomerInfo as CustomerInfoType } from '../../types/order';
-import { User, Phone, FileText } from 'lucide-react';
+import { CustomerInfo as CustomerInfoType, FulfillmentType } from '../../types/order';
+import { CHECKOUT_LIMITS } from '../../data/checkoutData';
+import { CheckoutErrors } from './validateCheckout';
 
 interface CustomerInfoProps {
   info: CustomerInfoType;
+  fulfillment: FulfillmentType;
+  errors: CheckoutErrors;
   onChange: (info: CustomerInfoType) => void;
 }
 
-export const CustomerInfo: React.FC<CustomerInfoProps> = ({ info, onChange }) => {
+const inputClass = (hasError: boolean) =>
+  `w-full px-4 py-3 rounded-md border bg-surface text-primary text-sm focus:outline-none focus:ring-2 focus:ring-secondary/30 ${
+    hasError ? 'border-error' : 'border-oat focus:border-secondary'
+  }`;
+
+export const CustomerInfo: React.FC<CustomerInfoProps> = ({ info, fulfillment, errors, onChange }) => {
+  const required = fulfillment === 'delivery'; // BRULE-02: only delivery requires name + phone
+
   return (
-    <div className="bg-white rounded-3xl p-6 sm:p-8 border border-stone-200 space-y-6 shadow-sm">
-      <div className="flex items-center gap-3 border-b border-stone-100 pb-4">
-        <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold">
-          1
-        </div>
-        <h3 className="text-xl font-bold font-serif text-stone-900">
-          Customer Contact Info
-        </h3>
-      </div>
+    <section className="bg-surface rounded-xl p-5 sm:p-8 border border-oat shadow-card space-y-6">
+      <h2 className="font-display text-xl text-primary">Your details</h2>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-        
-        {/* Name Input */}
         <div className="space-y-2">
-          <label className="block text-xs font-bold uppercase tracking-wider text-stone-700">
-            Full Name <span className="text-rose-500">*</span>
+          <label htmlFor="name" className="block text-sm font-semibold text-primary">
+            Name {required ? <span className="text-error" aria-hidden="true">*</span> : <span className="text-cocoa font-normal">(optional)</span>}
           </label>
-          <div className="relative">
-            <User className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-stone-400" />
-            <input
-              type="text"
-              required
-              value={info.name}
-              onChange={e => onChange({ ...info, name: e.target.value })}
-              placeholder="e.g. Alex Morgan"
-              className="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-600/20 text-sm"
-            />
-          </div>
-        </div>
-
-        {/* Phone Input */}
-        <div className="space-y-2">
-          <label className="block text-xs font-bold uppercase tracking-wider text-stone-700">
-            Phone Number <span className="text-rose-500">*</span>
-          </label>
-          <div className="relative">
-            <Phone className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-stone-400" />
-            <input
-              type="tel"
-              required
-              value={info.phone}
-              onChange={e => onChange({ ...info, phone: e.target.value })}
-              placeholder="e.g. +1 555-019-2834"
-              className="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-600/20 text-sm"
-            />
-          </div>
-        </div>
-
-      </div>
-
-      {/* Order Notes */}
-      <div className="space-y-2 pt-2">
-        <label className="block text-xs font-bold uppercase tracking-wider text-stone-700">
-          General Order Notes (Optional)
-        </label>
-        <div className="relative">
-          <FileText className="absolute left-3.5 top-3.5 w-4 h-4 text-stone-400" />
-          <textarea
-            value={info.notes || ''}
-            onChange={e => onChange({ ...info, notes: e.target.value })}
-            placeholder="e.g. Please bring extra napkins, allergic to peanuts..."
-            rows={2}
-            className="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-600/20 text-sm"
+          <input
+            id="name"
+            type="text"
+            autoComplete="name"
+            value={info.name}
+            maxLength={CHECKOUT_LIMITS.name}
+            onChange={(e) => onChange({ ...info, name: e.target.value })}
+            aria-required={required}
+            aria-invalid={!!errors.name}
+            aria-describedby={errors.name ? 'name-error' : undefined}
+            className={inputClass(!!errors.name)}
           />
+          {errors.name && <p id="name-error" className="text-sm text-error">{errors.name}</p>}
+        </div>
+
+        <div className="space-y-2">
+          <label htmlFor="phone" className="block text-sm font-semibold text-primary">
+            Phone {required ? <span className="text-error" aria-hidden="true">*</span> : <span className="text-cocoa font-normal">(optional)</span>}
+          </label>
+          <input
+            id="phone"
+            type="tel"
+            autoComplete="tel"
+            value={info.phone}
+            onChange={(e) => onChange({ ...info, phone: e.target.value })}
+            aria-required={required}
+            aria-invalid={!!errors.phone}
+            aria-describedby={errors.phone ? 'phone-error' : undefined}
+            className={inputClass(!!errors.phone)}
+          />
+          {errors.phone && <p id="phone-error" className="text-sm text-error">{errors.phone}</p>}
         </div>
       </div>
 
-    </div>
+      <div className="space-y-2">
+        <label htmlFor="notes" className="block text-sm font-semibold text-primary">
+          Order note <span className="text-cocoa font-normal">(optional)</span>
+        </label>
+        <textarea
+          id="notes"
+          rows={3}
+          value={info.notes ?? ''}
+          maxLength={CHECKOUT_LIMITS.note}
+          onChange={(e) => onChange({ ...info, notes: e.target.value })}
+          aria-invalid={!!errors.notes}
+          aria-describedby={errors.notes ? 'notes-error' : undefined}
+          className={inputClass(!!errors.notes)}
+        />
+        {errors.notes && <p id="notes-error" className="text-sm text-error">{errors.notes}</p>}
+      </div>
+    </section>
   );
 };
