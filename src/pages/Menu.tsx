@@ -79,6 +79,16 @@ const sweetIds = [
   'bb-original-24'
 ];
 
+// Only these six products are displayed as Best Sellers.
+const bestSellerIds = [
+  'bb-original-1',
+  'bb-original-4',
+  'bb-original-6',
+  'bb-original-7',
+  'bb-original-13',
+  'bb-original-19'
+];
+
 const categories = [
   { id: 'all', label: 'All' },
   { id: 'hot', label: 'Hot' },
@@ -206,7 +216,9 @@ export const Menu: React.FC = () => {
 
     if (sortBy === 'featured') {
       result.sort(
-        (a, b) => Number(Boolean(b.popular)) - Number(Boolean(a.popular))
+        (a, b) =>
+          Number(bestSellerIds.includes(b.id)) -
+          Number(bestSellerIds.includes(a.id))
       );
     }
 
@@ -380,7 +392,7 @@ export const Menu: React.FC = () => {
                       loading={index < 4 ? 'eager' : 'lazy'}
                     />
 
-                    {item.popular && (
+                    {bestSellerIds.includes(item.id) && (
                       <span className="mo-badge">Bestseller</span>
                     )}
 
