@@ -1,552 +1,1575 @@
 [
   {
-    "id": "brew-01",
-    "name": "Signiture Spanish Latte",
+    "id": "bb-original-1",
+    "name": "Ethiopian Guji Pour-Over",
     "category": "espresso",
     "price": 5.5,
-    "description": "Double shot of single-origin espresso blended with textured milk and velvety sweetened condensed milk.",
-    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80",
+    "description": "Light, expressive cup with bergamot and white peach notes.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900",
     "popular": true,
     "available": true,
-    "isDailySpecial": true,
-    "prepTimeMinutes": 4,
-    "calories": 280,
+    "isDailySpecial": false,
     "sizeOptions": [
       {
         "id": "S",
-        "name": "Small (8oz)",
-        "priceModifier": 0
+        "name": "Standard",
+        "priceModifier": 0.0
       },
       {
         "id": "M",
-        "name": "Medium (12oz)",
-        "priceModifier": 0.75
+        "name": "Double",
+        "priceModifier": 1.0
       },
       {
         "id": "L",
-        "name": "Large (16oz)",
-        "priceModifier": 1.5
+        "name": "Triple",
+        "priceModifier": 1.85
       }
     ],
     "milkOptions": [
       {
-        "id": "whole",
-        "name": "Whole Milk",
-        "priceModifier": 0
+        "id": "whole-organic-milk",
+        "name": "Whole Organic Milk",
+        "priceModifier": 0.0
       },
       {
-        "id": "skim",
-        "name": "Skim Milk",
-        "priceModifier": 0
-      },
-      {
-        "id": "oat",
-        "name": "Oat Milk (Barista Blend)",
-        "priceModifier": 0.85
-      },
-      {
-        "id": "almond",
-        "name": "Almond Milk",
+        "id": "barista-oat-milk",
+        "name": "Barista Oat Milk",
         "priceModifier": 0.75
       },
       {
-        "id": "soy",
-        "name": "Soy Milk",
-        "priceModifier": 0.7
-      }
-    ],
-    "sugarOptions": [
-      {
-        "id": "none",
-        "name": "Unsweetened (0%)"
-      },
-      {
-        "id": "25",
-        "name": "Less Sweet (25%)"
-      },
-      {
-        "id": "50",
-        "name": "Half Sweet (50%)"
-      },
-      {
-        "id": "100",
-        "name": "Regular Sweet (100%)"
+        "id": "artisan-almond-milk",
+        "name": "Artisan Almond Milk",
+        "priceModifier": 0.75
       }
     ],
     "extraOptions": [
       {
-        "id": "extra_shot",
-        "name": "Extra Espresso Shot",
-        "price": 1
+        "id": "extras-1-1",
+        "name": "Extra shot",
+        "price": 1.25
       },
       {
-        "id": "vanilla_syrup",
-        "name": "Madagascar Vanilla Syrup",
-        "price": 0.75
+        "id": "extras-2-1",
+        "name": "Vanilla",
+        "price": 0.6
       },
       {
-        "id": "caramel_drizzle",
-        "name": "Artisan Caramel Drizzle",
-        "price": 0.75
-      },
-      {
-        "id": "whipped_cream",
-        "name": "House Whipped Cream",
+        "id": "extras-3-1",
+        "name": "Honey",
         "price": 0.5
       }
     ]
   },
   {
-    "id": "brew-02",
-    "name": "Smoked Vanilla Cold Brew",
-    "category": "cold_brew",
-    "price": 5.8,
-    "description": "18-hour cold steeped Arabica bean elixir infused with house-smoked vanilla bean syrup over artisanal ice block.",
-    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80",
-    "popular": true,
-    "available": true,
-    "isDailySpecial": false,
-    "sizeOptions": [
-      {
-        "id": "S",
-        "name": "Small (8oz)",
-        "priceModifier": 0
-      },
-      {
-        "id": "M",
-        "name": "Medium (12oz)",
-        "priceModifier": 0.75
-      },
-      {
-        "id": "L",
-        "name": "Large (16oz)",
-        "priceModifier": 1.5
-      }
-    ],
-    "milkOptions": [
-      {
-        "id": "whole",
-        "name": "Whole Milk",
-        "priceModifier": 0
-      },
-      {
-        "id": "skim",
-        "name": "Skim Milk",
-        "priceModifier": 0
-      },
-      {
-        "id": "oat",
-        "name": "Oat Milk (Barista Blend)",
-        "priceModifier": 0.85
-      },
-      {
-        "id": "almond",
-        "name": "Almond Milk",
-        "priceModifier": 0.75
-      },
-      {
-        "id": "soy",
-        "name": "Soy Milk",
-        "priceModifier": 0.7
-      }
-    ],
-    "sugarOptions": [
-      {
-        "id": "none",
-        "name": "Unsweetened (0%)"
-      },
-      {
-        "id": "25",
-        "name": "Less Sweet (25%)"
-      },
-      {
-        "id": "50",
-        "name": "Half Sweet (50%)"
-      },
-      {
-        "id": "100",
-        "name": "Regular Sweet (100%)"
-      }
-    ],
-    "extraOptions": [
-      {
-        "id": "extra_shot",
-        "name": "Extra Espresso Shot",
-        "price": 1
-      },
-      {
-        "id": "vanilla_syrup",
-        "name": "Madagascar Vanilla Syrup",
-        "price": 0.75
-      },
-      {
-        "id": "caramel_drizzle",
-        "name": "Artisan Caramel Drizzle",
-        "price": 0.75
-      },
-      {
-        "id": "whipped_cream",
-        "name": "House Whipped Cream",
-        "price": 0.5
-      }
-    ],
-    "prepTimeMinutes": 3,
-    "calories": 140
-  },
-  {
-    "id": "brew-03",
-    "name": "Classic Golden Cappuccino",
+    "id": "bb-original-2",
+    "name": "Oat Milk Honey Flat White",
     "category": "espresso",
-    "price": 4.8,
-    "description": "Rich espresso topped with a deep layer of silky micro-foam and dustings of organic cocoa.",
-    "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80",
-    "popular": false,
-    "available": true,
-    "isDailySpecial": false,
-    "sizeOptions": [
-      {
-        "id": "S",
-        "name": "Small (8oz)",
-        "priceModifier": 0
-      },
-      {
-        "id": "M",
-        "name": "Medium (12oz)",
-        "priceModifier": 0.75
-      },
-      {
-        "id": "L",
-        "name": "Large (16oz)",
-        "priceModifier": 1.5
-      }
-    ],
-    "milkOptions": [
-      {
-        "id": "whole",
-        "name": "Whole Milk",
-        "priceModifier": 0
-      },
-      {
-        "id": "skim",
-        "name": "Skim Milk",
-        "priceModifier": 0
-      },
-      {
-        "id": "oat",
-        "name": "Oat Milk (Barista Blend)",
-        "priceModifier": 0.85
-      },
-      {
-        "id": "almond",
-        "name": "Almond Milk",
-        "priceModifier": 0.75
-      },
-      {
-        "id": "soy",
-        "name": "Soy Milk",
-        "priceModifier": 0.7
-      }
-    ],
-    "sugarOptions": [
-      {
-        "id": "none",
-        "name": "Unsweetened (0%)"
-      },
-      {
-        "id": "25",
-        "name": "Less Sweet (25%)"
-      },
-      {
-        "id": "50",
-        "name": "Half Sweet (50%)"
-      },
-      {
-        "id": "100",
-        "name": "Regular Sweet (100%)"
-      }
-    ],
-    "extraOptions": [
-      {
-        "id": "extra_shot",
-        "name": "Extra Espresso Shot",
-        "price": 1
-      },
-      {
-        "id": "vanilla_syrup",
-        "name": "Madagascar Vanilla Syrup",
-        "price": 0.75
-      },
-      {
-        "id": "caramel_drizzle",
-        "name": "Artisan Caramel Drizzle",
-        "price": 0.75
-      },
-      {
-        "id": "whipped_cream",
-        "name": "House Whipped Cream",
-        "price": 0.5
-      }
-    ],
-    "prepTimeMinutes": 4,
-    "calories": 180
-  },
-  {
-    "id": "brew-04",
-    "name": "Ceremonial Uji Matcha Latte",
-    "category": "tea",
-    "price": 6.2,
-    "description": "First-harvest Kyoto Uji green tea whisked with silky steamed milk and subtle raw honey notes.",
-    "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80",
+    "price": 5.25,
+    "description": "Velvety espresso, oat milk and a touch of wildflower honey.",
+    "image": "https://images.ctfassets.net/mmj89upnmd9d/5gKm6nmokvsKyE2rsjdYC9/03239895eb3ff6b27af278263081e025/Honey_Flat_White_Paulig_Pro.jpg?fit=fill&h=900&w=1350",
     "popular": true,
     "available": true,
     "isDailySpecial": false,
     "sizeOptions": [
       {
         "id": "S",
-        "name": "Small (8oz)",
-        "priceModifier": 0
+        "name": "Standard",
+        "priceModifier": 0.0
       },
       {
         "id": "M",
-        "name": "Medium (12oz)",
-        "priceModifier": 0.75
+        "name": "Double",
+        "priceModifier": 1.0
       },
       {
         "id": "L",
-        "name": "Large (16oz)",
-        "priceModifier": 1.5
+        "name": "Triple",
+        "priceModifier": 1.85
       }
     ],
     "milkOptions": [
       {
-        "id": "whole",
-        "name": "Whole Milk",
-        "priceModifier": 0
+        "id": "whole-organic-milk",
+        "name": "Whole Organic Milk",
+        "priceModifier": 0.0
       },
       {
-        "id": "skim",
-        "name": "Skim Milk",
-        "priceModifier": 0
+        "id": "barista-oat-milk",
+        "name": "Barista Oat Milk",
+        "priceModifier": 0.0
       },
       {
-        "id": "oat",
-        "name": "Oat Milk (Barista Blend)",
-        "priceModifier": 0.85
-      },
-      {
-        "id": "almond",
-        "name": "Almond Milk",
+        "id": "artisan-almond-milk",
+        "name": "Artisan Almond Milk",
         "priceModifier": 0.75
-      },
-      {
-        "id": "soy",
-        "name": "Soy Milk",
-        "priceModifier": 0.7
-      }
-    ],
-    "sugarOptions": [
-      {
-        "id": "none",
-        "name": "Unsweetened (0%)"
-      },
-      {
-        "id": "25",
-        "name": "Less Sweet (25%)"
-      },
-      {
-        "id": "50",
-        "name": "Half Sweet (50%)"
-      },
-      {
-        "id": "100",
-        "name": "Regular Sweet (100%)"
       }
     ],
     "extraOptions": [
       {
-        "id": "extra_shot",
-        "name": "Extra Espresso Shot",
-        "price": 1
+        "id": "extras-1-2",
+        "name": "Extra shot",
+        "price": 1.25
       },
       {
-        "id": "vanilla_syrup",
-        "name": "Madagascar Vanilla Syrup",
-        "price": 0.75
+        "id": "extras-2-2",
+        "name": "Vanilla",
+        "price": 0.6
       },
       {
-        "id": "caramel_drizzle",
-        "name": "Artisan Caramel Drizzle",
-        "price": 0.75
-      },
-      {
-        "id": "whipped_cream",
-        "name": "House Whipped Cream",
+        "id": "extras-3-2",
+        "name": "Honey",
         "price": 0.5
       }
-    ],
-    "prepTimeMinutes": 5,
-    "calories": 210
+    ]
   },
   {
-    "id": "brew-05",
-    "name": "Caramel Cloud Macchiato",
+    "id": "bb-original-3",
+    "name": "Ceremonial Matcha Cortado",
     "category": "espresso",
     "price": 5.75,
-    "description": "Freshly steamed milk marked with espresso and completed with handmade dark caramel drizzle.",
-    "image": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=800&q=80",
+    "description": "Stone-ground ceremonial matcha balanced with silky steamed milk.",
+    "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=900",
     "popular": false,
     "available": true,
     "isDailySpecial": false,
     "sizeOptions": [
       {
         "id": "S",
-        "name": "Small (8oz)",
-        "priceModifier": 0
+        "name": "Standard",
+        "priceModifier": 0.0
       },
       {
         "id": "M",
-        "name": "Medium (12oz)",
-        "priceModifier": 0.75
-      },
-      {
-        "id": "L",
-        "name": "Large (16oz)",
-        "priceModifier": 1.5
+        "name": "Large",
+        "priceModifier": 1.0
       }
     ],
     "milkOptions": [
       {
-        "id": "whole",
-        "name": "Whole Milk",
-        "priceModifier": 0
+        "id": "whole-organic-milk",
+        "name": "Whole Organic Milk",
+        "priceModifier": 0.0
       },
       {
-        "id": "skim",
-        "name": "Skim Milk",
-        "priceModifier": 0
-      },
-      {
-        "id": "oat",
-        "name": "Oat Milk (Barista Blend)",
-        "priceModifier": 0.85
-      },
-      {
-        "id": "almond",
-        "name": "Almond Milk",
+        "id": "barista-oat-milk",
+        "name": "Barista Oat Milk",
         "priceModifier": 0.75
-      },
-      {
-        "id": "soy",
-        "name": "Soy Milk",
-        "priceModifier": 0.7
-      }
-    ],
-    "sugarOptions": [
-      {
-        "id": "none",
-        "name": "Unsweetened (0%)"
-      },
-      {
-        "id": "25",
-        "name": "Less Sweet (25%)"
-      },
-      {
-        "id": "50",
-        "name": "Half Sweet (50%)"
-      },
-      {
-        "id": "100",
-        "name": "Regular Sweet (100%)"
       }
     ],
     "extraOptions": [
       {
-        "id": "extra_shot",
-        "name": "Extra Espresso Shot",
-        "price": 1
+        "id": "extras-1-3",
+        "name": "Vanilla",
+        "price": 0.6
       },
       {
-        "id": "vanilla_syrup",
-        "name": "Madagascar Vanilla Syrup",
-        "price": 0.75
-      },
-      {
-        "id": "caramel_drizzle",
-        "name": "Artisan Caramel Drizzle",
-        "price": 0.75
-      },
-      {
-        "id": "whipped_cream",
-        "name": "House Whipped Cream",
+        "id": "extras-2-3",
+        "name": "Honey",
         "price": 0.5
       }
+    ]
+  },
+  {
+    "id": "bb-original-4",
+    "name": "Pain au Chocolat",
+    "category": "bakery",
+    "price": 4.25,
+    "description": "Flaky, butter-rich pastry with dark chocolate batons.",
+    "image": "https://tofuu.getjusto.com/orioneat-local/resized2/uNG3HqQLzTSLHnKgb-2400-x.webp?utm_source=chatgpt.com",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "warm-1-4",
+        "name": "Warm: Warm it up",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-4",
+        "name": "Add butter",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-5",
+    "name": "Cardamom Morning Bun",
+    "category": "bakery",
+    "price": 4.5,
+    "description": "Laminated pastry rolled in fragrant cardamom sugar.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900",
+    "popular": false,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "warm-1-5",
+        "name": "Warm: Warm it up",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-5",
+        "name": "Add butter",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-6",
+    "name": "Heirloom Tomato & Ricotta",
+    "category": "dessert",
+    "price": 12.5,
+    "description": "Seasonal tomatoes, whipped ricotta, herbs and grilled sourdough.",
+    "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/tomato_toast.jpg",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "extras-1-6",
+        "name": "Add avocado",
+        "price": 2.0
+      },
+      {
+        "id": "extras-2-6",
+        "name": "Add poached egg",
+        "price": 2.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-7",
+    "name": "Cascara Citrus Cold Brew",
+    "category": "cold_brew",
+    "price": 5.0,
+    "description": "Slow-steeped coffee with bright citrus and a clean finish.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1400&q=90",
+    "popular": false,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Standard",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 1.0
+      }
     ],
-    "prepTimeMinutes": 4,
-    "calories": 260
+    "extraOptions": [
+      {
+        "id": "extras-1-7",
+        "name": "Vanilla",
+        "price": 0.6
+      },
+      {
+        "id": "extras-2-7",
+        "name": "Extra shot",
+        "price": 1.25
+      }
+    ]
   },
   {
-    "id": "bake-01",
-    "name": "Butter Flake French Croissant",
-    "category": "bakery",
-    "price": 4.2,
-    "description": "72-layer hand-laminated pastry baked with 100% Normandy French butter until golden brown.",
-    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+    "id": "bb-original-8",
+    "name": "Spanish Iced Latte",
+    "category": "cold_brew",
+    "price": 5.5,
+    "description": "Chilled espresso blended with creamy milk and a hint of sweet condensed milk.",
+    "image": "https://assets.terradium.io/projects/a297a250-bbb0-5f55-bc32-b0bd9d6aa048/content/c1e66436-41ab-406c-8763-e2897268f17d/featured.jpg?utm_source=chatgpt.com",
     "popular": true,
     "available": true,
     "isDailySpecial": false,
-    "prepTimeMinutes": 2,
-    "calories": 340
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Standard",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 1.0
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-organic-milk",
+        "name": "Whole Organic Milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "barista-oat-milk",
+        "name": "Barista Oat Milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "artisan-almond-milk",
+        "name": "Artisan Almond Milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-8",
+        "name": "Extra shot",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-8",
+        "name": "Vanilla",
+        "price": 0.6
+      }
+    ]
   },
   {
-    "id": "bake-02",
-    "name": "Pecan Cinnamon Scroll",
-    "category": "bakery",
-    "price": 4.9,
-    "description": "Fluffy brioche swirled with Ceylon cinnamon, caramelized pecans, and cream cheese glaze.",
-    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
-    "popular": true,
-    "available": true,
-    "isDailySpecial": false,
-    "prepTimeMinutes": 2,
-    "calories": 420
-  },
-  {
-    "id": "bake-03",
-    "name": "Sourdough Avocado & Egg Toast",
-    "category": "bakery",
-    "price": 8.5,
-    "description": "House-made sourdough toasted and topped with smashed Haas avocado, poached egg, microgreens, and chilli flakes.",
-    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+    "id": "bb-original-9",
+    "name": "Japanese Yuzu Iced Tea",
+    "category": "cold_brew",
+    "price": 4.75,
+    "description": "Refreshing iced green tea with bright Japanese yuzu citrus.",
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=900",
     "popular": false,
     "available": true,
     "isDailySpecial": false,
-    "prepTimeMinutes": 8,
-    "calories": 380
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Standard",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-9",
+        "name": "Extra citrus",
+        "price": 0.5
+      },
+      {
+        "id": "extras-2-9",
+        "name": "Honey",
+        "price": 0.5
+      }
+    ]
   },
   {
-    "id": "sweet-01",
-    "name": "Burnt Basque Cheesecake",
-    "category": "dessert",
-    "price": 6.9,
-    "description": "Creamy crustless cheesecake baked at high heat for a caramelized top and molten center.",
-    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=80",
+    "id": "bb-original-10",
+    "name": "Pistachio Baklava Roll",
+    "category": "bakery",
+    "price": 4.75,
+    "description": "Crisp golden pastry layered with pistachios and delicate honey syrup.",
+    "image": "https://images.openai.com/static-rsc-4/PPXxYNO0fDrtXowUQz7vtUZrt-qvcrlU-VSPn_UlY2V1Sde6Eqc7hXjwzCTQaUivNZZlvLvp9_5xaF0AWAozB8lRQ7Wf32y3zW4qonWcmZCvclwNpYSpr6rRjZvoZDpao2PeLlDsloO_xtU78fJONbpTOkKvldacmEfXIsLDsJO5Qa0ywJEpJ3BlNGAV-Msy?purpose=fullsize",
     "popular": true,
     "available": true,
     "isDailySpecial": false,
-    "prepTimeMinutes": 2,
-    "calories": 460
+    "extraOptions": [
+      {
+        "id": "warm-1-10",
+        "name": "Warm: Warm it up",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-10",
+        "name": "Extra pistachio",
+        "price": 0.75
+      },
+      {
+        "id": "extras-2-10",
+        "name": "Honey drizzle",
+        "price": 0.5
+      }
+    ]
   },
   {
-    "id": "sweet-02",
-    "name": "Dark Chocolate Hazelnut Tart",
+    "id": "bb-original-11",
+    "name": "Mediterranean Halloumi Toast",
     "category": "dessert",
-    "price": 6.5,
-    "description": "70% Valrhona dark chocolate ganache in a cocoa crust topped with roasted Piemonte hazelnuts.",
-    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
-    "popular": false,
+    "price": 11.5,
+    "description": "Grilled halloumi, smashed avocado, fresh tomato and herbs on sourdough.",
+    "image": "https://saltedmint.com/wp-content/uploads/2018/03/Halloumi-Bruschetta-5-1024x1536.jpg",
+    "popular": true,
     "available": true,
     "isDailySpecial": false,
-    "prepTimeMinutes": 2,
-    "calories": 390
+    "extraOptions": [
+      {
+        "id": "extras-1-11",
+        "name": "Add poached egg",
+        "price": 2.5
+      },
+      {
+        "id": "extras-2-11",
+        "name": "Extra avocado",
+        "price": 2.0
+      },
+      {
+        "id": "extras-3-11",
+        "name": "Chili flakes",
+        "price": 0.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-12",
+    "name": "Korean Sesame Chicken Sandwich",
+    "category": "dessert",
+    "price": 12.0,
+    "description": "Crispy chicken with sesame slaw and a gently spicy Korean-inspired sauce.",
+    "image": "https://static.wixstatic.com/media/b22b18_1d510bcd471f4a9090312e0613533f72~mv2.jpg/v1/fill/w_6000%2Ch_4000%2Cal_c%2Cq_90/korean%20fried%20chicken%20sandwich.jpg?utm_source=chatgpt.com",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "extras-1-12",
+        "name": "Extra chicken",
+        "price": 2.5
+      },
+      {
+        "id": "extras-2-12",
+        "name": "Extra sauce",
+        "price": 0.5
+      },
+      {
+        "id": "extras-3-12",
+        "name": "Add cheese",
+        "price": 1.0
+      }
+    ]
+  },
+  {
+    "id": "bb-original-13",
+    "name": "Brown Sugar Cinnamon Latte",
+    "category": "cold_brew",
+    "price": 5.75,
+    "description": "Double espresso with steamed milk, brown sugar and a warm cinnamon finish.",
+    "image": "https://cdn.shopify.com/s/files/1/0675/3452/0484/files/Cozy_Brown_Sugar_Cinnamon_Latte.webp?v=1739332349",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Small",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Medium",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "L",
+        "name": "Large",
+        "priceModifier": 1.35
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole Milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat Milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond Milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-13",
+        "name": "Extra Shot",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-13",
+        "name": "Cinnamon syrup",
+        "price": 0.6
+      },
+      {
+        "id": "extras-3-13",
+        "name": "Vanilla",
+        "price": 0.6
+      },
+      {
+        "id": "ice-1-13",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-13",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-13",
+        "name": "Ice: No ice",
+        "price": 0.0
+      }
+    ]
+  },
+  {
+    "id": "bb-original-14",
+    "name": "Salted Caramel Macchiato",
+    "category": "cold_brew",
+    "price": 6.0,
+    "description": "Layered espresso, silky milk and house salted caramel.",
+    "image": "https://images.deliveryhero.io/image/fd-ph/Products/56384376.jpg?width=%25s",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Small",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Medium",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "L",
+        "name": "Large",
+        "priceModifier": 1.35
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole Milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat Milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond Milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-14",
+        "name": "Extra Shot",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-14",
+        "name": "Caramel",
+        "price": 0.6
+      },
+      {
+        "id": "extras-3-14",
+        "name": "Vanilla",
+        "price": 0.6
+      },
+      {
+        "id": "ice-1-14",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-14",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-14",
+        "name": "Ice: No ice",
+        "price": 0.0
+      }
+    ]
+  },
+  {
+    "id": "bb-original-15",
+    "name": "Mocha Velvet",
+    "category": "cold_brew",
+    "price": 5.95,
+    "description": "Rich espresso blended with dark chocolate and velvety milk.",
+    "image": "https://images.unsplash.com/photo-1596078841463-5504c992222f?fm=jpg&q=85&w=2000&utm_source=chatgpt.com",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Small",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Medium",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "L",
+        "name": "Large",
+        "priceModifier": 1.35
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole Milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat Milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond Milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-15",
+        "name": "Extra Shot",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-15",
+        "name": "Whipped cream",
+        "price": 0.75
+      },
+      {
+        "id": "extras-3-15",
+        "name": "Chocolate drizzle",
+        "price": 0.5
+      },
+      {
+        "id": "ice-1-15",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-15",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-15",
+        "name": "Ice: No ice",
+        "price": 0.0
+      }
+    ]
+  },
+  {
+    "id": "bb-original-16",
+    "name": "Vanilla Bean Cold Brew",
+    "category": "cold_brew",
+    "price": 5.5,
+    "description": "Slow-steeped coffee with vanilla bean and a smooth finish.",
+    "image": "https://www.starbucks.com.au/assets/uploads/2023/08/sbx20190607-32930-vanillasweetcreamcoldbrew-onwhite-corelib-srgb-1.png",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Small",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Medium",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "L",
+        "name": "Large",
+        "priceModifier": 1.35
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole Milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat Milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond Milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-16",
+        "name": "Vanilla",
+        "price": 0.6
+      },
+      {
+        "id": "extras-2-16",
+        "name": "Cold foam",
+        "price": 0.85
+      },
+      {
+        "id": "extras-3-16",
+        "name": "Extra Shot",
+        "price": 1.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-17",
+    "name": "Strawberry Matcha Cloud",
+    "category": "cold_brew",
+    "price": 6.25,
+    "description": "Earthy matcha layered over strawberry milk and ice.",
+    "image": "https://matchaheaven.cz/cdn/shop/articles/Jahoda_c33417f6-9dcc-4354-8f02-b7ddb10383c3.jpg?v=1752093260&utm_source=chatgpt.com",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Small",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Medium",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "L",
+        "name": "Large",
+        "priceModifier": 1.35
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole Milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat Milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond Milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-17",
+        "name": "Strawberry cold foam",
+        "price": 0.85
+      },
+      {
+        "id": "extras-2-17",
+        "name": "Vanilla",
+        "price": 0.6
+      },
+      {
+        "id": "extras-3-17",
+        "name": "Matcha shot",
+        "price": 1.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-18",
+    "name": "Peach Hibiscus Iced Tea",
+    "category": "cold_brew",
+    "price": 4.75,
+    "description": "Bright hibiscus tea with juicy peach and a citrus lift.",
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Small",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Medium",
+        "priceModifier": 0.5
+      },
+      {
+        "id": "L",
+        "name": "Large",
+        "priceModifier": 0.85
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "ice-1-18",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-18",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-18",
+        "name": "Ice: No ice",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-18",
+        "name": "Peach pieces",
+        "price": 0.5
+      },
+      {
+        "id": "extras-2-18",
+        "name": "Honey",
+        "price": 0.5
+      },
+      {
+        "id": "extras-3-18",
+        "name": "Lemon",
+        "price": 0.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-19",
+    "name": "Butter Croissant",
+    "category": "bakery",
+    "price": 3.5,
+    "description": "Golden, flaky, all-butter pastry baked fresh each morning.",
+    "image": "https://images.unsplash.com/photo-1623334044303-241021148842?w=900",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "warm-1-19",
+        "name": "Warm: Warm it up",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-19",
+        "name": "Add butter",
+        "price": 0.5
+      },
+      {
+        "id": "extras-2-19",
+        "name": "Jam",
+        "price": 0.6
+      }
+    ]
+  },
+  {
+    "id": "bb-original-20",
+    "name": "Blueberry Cheesecake",
+    "category": "bakery",
+    "price": 5.25,
+    "description": "Creamy vanilla cheesecake finished with blueberry compote.",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=1000&q=85",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "extras-1-20",
+        "name": "Whipped cream",
+        "price": 0.75
+      },
+      {
+        "id": "extras-2-20",
+        "name": "Blueberry compote",
+        "price": 0.85
+      },
+      {
+        "id": "extras-3-20",
+        "name": "Chocolate drizzle",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-21",
+    "name": "Chocolate Fudge Brownie",
+    "category": "bakery",
+    "price": 4.0,
+    "description": "Deep chocolate brownie with a soft fudgy center.",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1000&q=85",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "warm-1-21",
+        "name": "Warm: Warm it up",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-21",
+        "name": "Vanilla ice cream",
+        "price": 1.5
+      },
+      {
+        "id": "extras-2-21",
+        "name": "Chocolate drizzle",
+        "price": 0.5
+      },
+      {
+        "id": "extras-3-21",
+        "name": "Whipped cream",
+        "price": 0.75
+      }
+    ]
+  },
+  {
+    "id": "bb-original-22",
+    "name": "Avocado & Egg Toast",
+    "category": "dessert",
+    "price": 10.5,
+    "description": "Sourdough toast topped with smashed avocado, egg and herbs.",
+    "image": "https://claraplate.com/wp-content/uploads/2025/05/Avocado-Toast-with-Egg-1.webp",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "bread-1-22",
+        "name": "Bread: Sourdough",
+        "price": 0.0
+      },
+      {
+        "id": "bread-2-22",
+        "name": "Bread: Multigrain",
+        "price": 0.5
+      },
+      {
+        "id": "egg-1-22",
+        "name": "Egg: Sunny side up",
+        "price": 0.0
+      },
+      {
+        "id": "egg-2-22",
+        "name": "Egg: Scrambled",
+        "price": 0.0
+      },
+      {
+        "id": "egg-3-22",
+        "name": "Egg: Fried egg",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-22",
+        "name": "Extra avocado",
+        "price": 1.5
+      },
+      {
+        "id": "extras-2-22",
+        "name": "Feta",
+        "price": 1.0
+      },
+      {
+        "id": "extras-3-22",
+        "name": "Chili flakes",
+        "price": 0.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-23",
+    "name": "Smoky Turkey Melt",
+    "category": "dessert",
+    "price": 11.75,
+    "description": "Toasted sourdough with smoked turkey, cheese and house sauce.",
+    "image": "https://images.squarespace-cdn.com/content/v1/5ed30d532bc5dc1defc56908/1646673921839-HB9TEYEV5C8LZ94GDZ3A/Hot-sandwhiches-3.jpg?utm_source=chatgpt.com",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "bread-1-23",
+        "name": "Bread: Sourdough",
+        "price": 0.0
+      },
+      {
+        "id": "bread-2-23",
+        "name": "Bread: Multigrain",
+        "price": 0.5
+      },
+      {
+        "id": "extras-1-23",
+        "name": "Extra turkey",
+        "price": 2.25
+      },
+      {
+        "id": "extras-2-23",
+        "name": "Swiss cheese",
+        "price": 0.75
+      },
+      {
+        "id": "extras-3-23",
+        "name": "Smoked cheddar",
+        "price": 0.85
+      },
+      {
+        "id": "extras-4-23",
+        "name": "Extra sauce",
+        "price": 0.35
+      }
+    ]
+  },
+  {
+    "id": "bb-original-24",
+    "name": "Pancake Stack",
+    "category": "dessert",
+    "price": 9.5,
+    "description": "Fluffy buttermilk pancakes with maple syrup and seasonal fruit.",
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=1000&q=85",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "extraOptions": [
+      {
+        "id": "portion-1-24",
+        "name": "Portion: Two pancakes",
+        "price": 0.0
+      },
+      {
+        "id": "portion-2-24",
+        "name": "Portion: Three pancakes",
+        "price": 2.0
+      },
+      {
+        "id": "portion-3-24",
+        "name": "Portion: Four pancakes",
+        "price": 3.5
+      },
+      {
+        "id": "extras-1-24",
+        "name": "Fresh berries",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-24",
+        "name": "Whipped cream",
+        "price": 0.75
+      },
+      {
+        "id": "extras-3-24",
+        "name": "Maple syrup",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-25",
+    "name": "Classic Hot Americano",
+    "category": "espresso",
+    "price": 4.25,
+    "description": "A clean, balanced espresso softened with hot water.",
+    "image": "https://images.squarespace-cdn.com/content/v1/6241faf1b402292232c70e24/1659976291724-HIM3FGYNO1JOI1WVITH3/image-asset.jpeg",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.75
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "sugar",
+        "name": "少 sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-25",
+        "name": "Extra shot",
+        "price": 1.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-26",
+    "name": "Vanilla Cinnamon Cappuccino",
+    "category": "espresso",
+    "price": 5.25,
+    "description": "A comforting hot cappuccino finished with vanilla and cinnamon.",
+    "image": "https://cdn.citiesapps.com/images/eyJidWNrZXQiOiJhcHBsaWNhdGlvbi1wcm9kLXBhZ2VzLWJ1Y2tldCIsImtleSI6ImNhZDEyMTMxMDA5NDliYmM2N2IxYWM0Ni9pbWFnZXMvcHJvZmlsZS8xNjk2NTk2OTEzMzE4X3YxX21pZ3JhdGVkX2ltYWdlXzYxNTc1NjQyLmpwZWciLCJlZGl0cyI6eyJjcm9wIjp7IndpZHRoIjo4NTIsImhlaWdodCI6ODUyLCJ0b3AiOjAsImxlZnQiOjE5OH0sInJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsImhlaWdodCI6ODc0LCJ3aWR0aCI6MTMxNH19fQ==",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.85
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-26",
+        "name": "Extra shot",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-26",
+        "name": "Vanilla",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-27",
+    "name": "Ginger Mint Herbal Tea",
+    "category": "espresso",
+    "price": 3.75,
+    "description": "A soothing caffeine-free infusion of mint, ginger and lemon.",
+    "image": "https://media.elbalad.news/2024/10/large/943/7/182.jpg",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.65
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "light-sugar",
+        "name": "Light sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-27",
+        "name": "Honey",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-28",
+    "name": "Iced Oat Americano",
+    "category": "cold_brew",
+    "price": 4.75,
+    "description": "A chilled espresso americano with a smooth splash of oat milk.",
+    "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/americano_with_oat_milk.jpg",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.85
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "light-sugar",
+        "name": "Light sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "ice-1-28",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-28",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-28",
+        "name": "Ice: No ice",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-28",
+        "name": "Extra shot",
+        "price": 1.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-29",
+    "name": "Iced Hibiscus Lemon Tea",
+    "category": "cold_brew",
+    "price": 4.25,
+    "description": "A bright, ruby-red hibiscus tea with lemon over ice.",
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1200&q=88",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.75
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "light-sugar",
+        "name": "Light sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "ice-1-29",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-29",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-29",
+        "name": "Ice: No ice",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-29",
+        "name": "Fresh mint",
+        "price": 0.35
+      },
+      {
+        "id": "extras-2-29",
+        "name": "Lemon",
+        "price": 0.25
+      }
+    ]
+  },
+  {
+    "id": "bb-original-30",
+    "name": "Iced Matcha with Oat Milk",
+    "category": "cold_brew",
+    "price": 5.75,
+    "description": "Earthy ceremonial matcha shaken with creamy oat milk and ice.",
+    "image": "https://images.pexels.com/photos/36433625/pexels-photo-36433625/free-photo-of-refreshing-matcha-green-tea-drink-with-ice.jpeg?auto=compress&cs=tinysrgb&w=2000&utm_source=chatgpt.com",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.85
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "light-sugar",
+        "name": "Light sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "ice-1-30",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-30",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-30",
+        "name": "Ice: No ice",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-30",
+        "name": "Extra matcha",
+        "price": 0.85
+      },
+      {
+        "id": "extras-2-30",
+        "name": "Vanilla",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-31",
+    "name": "Honey Vanilla Latte",
+    "category": "espresso",
+    "price": 5.5,
+    "description": "A smooth espresso latte with steamed milk, fragrant vanilla and a touch of honey.",
+    "image": "https://images.squarespace-cdn.com/content/v1/6771d442600a9a6ee47bd005/0a55b6e8-cd7e-486e-af1b-d9c99bcc0aeb/b32e0518-a81c-43c0-b872-6b30e458f57a.png",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.85
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "light-sugar",
+        "name": "Light sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "extras-1-31",
+        "name": "Extra shot",
+        "price": 1.25
+      },
+      {
+        "id": "extras-2-31",
+        "name": "Vanilla",
+        "price": 0.5
+      },
+      {
+        "id": "extras-3-31",
+        "name": "Honey",
+        "price": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bb-original-32",
+    "name": "Iced Caramel Cold Brew",
+    "category": "cold_brew",
+    "price": 5.75,
+    "description": "Slow-steeped cold brew over ice with silky caramel and a smooth finish.",
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1200&q=88&sat=-12",
+    "popular": true,
+    "available": true,
+    "isDailySpecial": false,
+    "sizeOptions": [
+      {
+        "id": "S",
+        "name": "Regular",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "M",
+        "name": "Large",
+        "priceModifier": 0.85
+      }
+    ],
+    "milkOptions": [
+      {
+        "id": "whole-milk",
+        "name": "Whole milk",
+        "priceModifier": 0.0
+      },
+      {
+        "id": "oat-milk",
+        "name": "Oat milk",
+        "priceModifier": 0.75
+      },
+      {
+        "id": "almond-milk",
+        "name": "Almond milk",
+        "priceModifier": 0.75
+      }
+    ],
+    "sugarOptions": [
+      {
+        "id": "no-sugar",
+        "name": "No sugar"
+      },
+      {
+        "id": "light-sugar",
+        "name": "Light sugar"
+      },
+      {
+        "id": "regular-sugar",
+        "name": "Regular sugar"
+      }
+    ],
+    "extraOptions": [
+      {
+        "id": "ice-1-32",
+        "name": "Ice: Regular ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-2-32",
+        "name": "Ice: Light ice",
+        "price": 0.0
+      },
+      {
+        "id": "ice-3-32",
+        "name": "Ice: No ice",
+        "price": 0.0
+      },
+      {
+        "id": "extras-1-32",
+        "name": "Extra caramel",
+        "price": 0.6
+      },
+      {
+        "id": "extras-2-32",
+        "name": "Cold foam",
+        "price": 0.85
+      },
+      {
+        "id": "extras-3-32",
+        "name": "Extra shot",
+        "price": 1.25
+      }
+    ]
   }
 ]
