@@ -14,10 +14,10 @@ const money = (n: number) => `$${Number(n || 0).toFixed(2)}`;
 
 const categories = [
   { id: 'all', label: 'All' },
-  { id: 'espresso', label: 'Signature Brews' },
-  { id: 'cold_brew', label: 'Cold Craft' },
-  { id: 'bakery', label: 'Artisan Bakery' },
-  { id: 'dessert', label: 'Brunch & Plates' },
+  { id: 'espresso', label: 'Coffee' },
+  { id: 'cold_brew', label: 'Cold Drinks' },
+  { id: 'bakery', label: 'Bakery & Pastries' },
+  { id: 'dessert', label: 'Food & Desserts' },
 ] as const;
 
 const descriptionFor = (item: MenuItem) =>
