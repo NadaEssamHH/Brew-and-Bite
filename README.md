@@ -22,6 +22,8 @@ All product specifications and architectural decisions are located under the `/D
 - 🏗️ **[Folder Structure Breakdown](./Documentation/brew-bite-folder-structure.md)** — Component-driven architecture guide.
 - 💬 **[Client Q&A & Interview](./Documentation/client-answers.md)** — Domain insights and requirements gathering.
 - 🎨 **[Design Prompts](./Documentation/stitch-design-prompts.md)** — UI/UX design specifications and styling guidelines.
+- Live demo: https://brew-and-bite-fullstack.nada-essam-datasci-ai.workers.dev/?utm_source=chatgpt.com
+- Infographic https://www.canva.com/design/DAHdtizwSw0/DshHBJC2YUNcTk9Ju2_www/view
 
 ---
 
